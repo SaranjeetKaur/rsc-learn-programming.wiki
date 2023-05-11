@@ -1,3 +1,6 @@
+# May 11, 2023
+- Catchup from the previous email
+
 # April 28, 2023
 - Introduction of Sadiq and Saranjeet
 - Discussion on goals and expectations from this mentorship
