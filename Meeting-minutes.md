@@ -10,3 +10,11 @@
 - Discussion on goals and expectations from this mentorship
 - Sadiq: Setup a regularly weekly meeting on Thursdays 4:30-5:30 pm IST
 - Saranjeet: Provides initial resources to Sadiq
+
+# May 18, 2023
+- Creating folder and  textbook in the Shiny app
+- Understanding fluid page, server, function, input, output, session, ui
+- Running codes from web textbook to the shiny app
+- Discussion on the shiny app-related doubt questions
+- Planning for the next meeting to discuss more R-based questions.
+
